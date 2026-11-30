@@ -1,6 +1,6 @@
 {
   "source": "St. Louis Fed FRED Public CSV",
-  "updatedAt": "2026-11-20T13:00:08Z",
+  "updatedAt": "2026-11-30T18:41:48Z",
   "fetchedSeries": [
     "FEDFUNDS",
     "DGS3MO",
@@ -4690,14 +4690,14 @@
     {
       "quarter": "2026-Q3",
       "fedFunds": 3.75,
-      "corePceYoy": 3.12,
-      "realGdpYoy": 2.07,
-      "outputGap": 1.7,
+      "corePceYoy": 3.14,
+      "realGdpYoy": 2.29,
+      "outputGap": 1.92,
       "igOas": 0.84,
       "hyOas": 3.12,
       "govDebtPctGdp": 121.2,
       "fiscalDeficitPctGdp": 5.75,
-      "netExportsPctGdp": -3.69,
+      "netExportsPctGdp": -3.66,
       "curve": {
         "3M": 4.2,
         "1Y": 4.54,
@@ -4711,22 +4711,22 @@
     {
       "quarter": "2026-Q4",
       "fedFunds": 3.88,
-      "corePceYoy": 2.2,
+      "corePceYoy": 2.78,
       "realGdpYoy": 2.5,
       "outputGap": 0.0,
-      "igOas": 0.93,
-      "hyOas": 3.47,
+      "igOas": 0.97,
+      "hyOas": 3.68,
       "govDebtPctGdp": 121.2,
       "fiscalDeficitPctGdp": 5.75,
       "netExportsPctGdp": -2.8,
       "curve": {
         "3M": 4.34,
-        "1Y": 4.62,
-        "2Y": 4.8,
-        "5Y": 4.89,
-        "10Y": 5.07,
-        "20Y": 5.44,
-        "30Y": 5.41
+        "1Y": 4.56,
+        "2Y": 4.61,
+        "5Y": 4.65,
+        "10Y": 4.85,
+        "20Y": 5.28,
+        "30Y": 5.24
       }
     }
   ]
